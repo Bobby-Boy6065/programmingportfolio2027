@@ -127,3 +127,26 @@ Mouse:
 
 [link to Source Code](https://github.com/Bobby-Boy6065/programmingportfolio2027/tree/main/src/Timeline)
 
+### Car Runner
+
+## Overview
+A program that randomly makes cars going in different directions in different speeds
+## Current Status
+Working:
+- [has a total of 6 random cars]
+## How to Run
+Built with Processing.
+Processing version: [4.5.6]
+
+[After the project files are uploaded, identify the
+project folder and main .pde file to open and run.]
+
+
+## Project Files
+[Find the prodject files in the src file]
+
+
+![CarRunner](https://github.com/Bobby-Boy6065/programmingportfolio2027/blob/main/images/Screenshot%202026-12-14%20133112.png?raw=true)
+
+[link to Source Code](https://github.com/Bobby-Boy6065/programmingportfolio2027/tree/main/src/CarRunner)
+
