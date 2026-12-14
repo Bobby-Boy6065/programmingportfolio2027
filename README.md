@@ -92,12 +92,38 @@ Mouse:
 [Find the prodject files in the src file]
 
 ## Testing
-[Currently all the logic is good buttons are clear on what they are and easy to use]
-
-## Next Step
-[I am going to fix the clear button and make it so opperator buttons work on keyboard.]
+[The program works well and is ready to use]
 
 ![Grade Game](https://github.com/Bobby-Boy6065/programmingportfolio2027/blob/main/images/Screenshot%202026-12-14%20130517.png?raw=true)
 
 [link to Source Code](https://github.com/Bobby-Boy6065/programmingportfolio2027/tree/main/src/Grade)
+
+### Timeline
+
+## Overview
+A timeline of the history of computers
+## Current Status
+Working:
+- [has a total of 8 events]
+## How to Run
+Built with Processing.
+Processing version: [4.5.6]
+
+[After the project files are uploaded, identify the
+project folder and main .pde file to open and run.]
+
+## Controls
+Mouse:
+[Move the mouse over the year to see the event]
+
+
+## Project Files
+[Find the prodject files in the src file]
+
+## Testing
+[The program works well and is ready to use to look into history]
+
+![Timeline](https://github.com/Bobby-Boy6065/programmingportfolio2027/blob/main/images/Screenshot%202026-12-14%20131608.png?raw=true)
+
+[link to Source Code](https://github.com/Bobby-Boy6065/programmingportfolio2027/tree/main/src/Timeline)
 
