@@ -3,11 +3,9 @@
 ## Term 1 Projects
 
 ### Calculator 2026
-### Group Project
 
 ## Overview
 OOP Calculator using Proccessing for graphics and Java for computer Programming. Also has working Square root, squared, plus, minus, and so much more 
-OOP It is a coin collecting game that uses the characters from the game Brotato
 ## Current Status
 Working:
 - [Do math with positive or negative numbers]
