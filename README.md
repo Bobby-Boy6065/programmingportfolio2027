@@ -68,3 +68,36 @@ Keyboard:
 ![Draycen](https://github.com/Brodespend7/ProgrammingTeam2/blob/main/Images/Character1.gif?raw=true)
 
 [link to Source Code](https://github.com/Brodespend7/Brohalla/tree/main/src/Brohalla)
+
+### Grade Game
+
+## Overview
+A program to find your letter grade
+## Current Status
+Working:
+- [can find you letter grade biased off of you number grade]
+## How to Run
+Built with Processing.
+Processing version: [4.5.6]
+
+[After the project files are uploaded, identify the
+project folder and main .pde file to open and run.]
+
+## Controls
+Mouse:
+[Move the mouse to change the grades]
+
+
+## Project Files
+[Find the prodject files in the src file]
+
+## Testing
+[Currently all the logic is good buttons are clear on what they are and easy to use]
+
+## Next Step
+[I am going to fix the clear button and make it so opperator buttons work on keyboard.]
+
+![Calculator2026]()
+
+[link to Source Code]()
+
